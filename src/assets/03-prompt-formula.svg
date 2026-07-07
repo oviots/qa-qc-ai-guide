@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="450" viewBox="0 0 1280 450" role="img" aria-labelledby="title desc">
+  <title id="title">QA/QC prompt formula</title>
+  <desc id="desc">The five parts of a useful QA/QC prompt.</desc>
+  <style>
+    .bg{fill:#f8fafc}.surface{fill:#fff;stroke:#dbe3ee}.box{fill:#fff;stroke:#cbd5e1;stroke-width:1.5;rx:16;filter:url(#shadow)}.title{font:700 30px Arial,sans-serif;fill:#0f172a}.sub{font:15px Arial,sans-serif;fill:#475569}.h{font:700 18px Arial,sans-serif;fill:#0f172a}.s{font:14px Arial,sans-serif;fill:#475569}.plus{font:700 28px Arial,sans-serif;fill:#64748b}
+  </style>
+  <defs><filter id="shadow" x="-8%" y="-8%" width="116%" height="124%"><feDropShadow dx="0" dy="8" stdDeviation="7" flood-color="#0f172a" flood-opacity=".10"/></filter></defs>
+  <rect class="bg" width="1280" height="450"/><rect class="surface" x="26" y="26" width="1228" height="398" rx="24"/>
+  <text x="60" y="76" class="title">Prompt formula</text><text x="60" y="105" class="sub">Prompt tốt không cần dài; cần đủ 5 phần.</text>
+  <rect class="box" x="70" y="190" width="180" height="90"/><text class="h" x="160" y="228" text-anchor="middle">Role</text><text class="s" x="160" y="254" text-anchor="middle">QA senior</text>
+  <text class="plus" x="275" y="248" text-anchor="middle">+</text>
+  <rect class="box" x="310" y="190" width="180" height="90"/><text class="h" x="400" y="228" text-anchor="middle">Context</text><text class="s" x="400" y="254" text-anchor="middle">feature + rule</text>
+  <text class="plus" x="515" y="248" text-anchor="middle">+</text>
+  <rect class="box" x="550" y="190" width="180" height="90"/><text class="h" x="640" y="228" text-anchor="middle">Task</text><text class="s" x="640" y="254" text-anchor="middle">analyze / draft</text>
+  <text class="plus" x="755" y="248" text-anchor="middle">+</text>
+  <rect class="box" x="790" y="190" width="180" height="90"/><text class="h" x="880" y="228" text-anchor="middle">Rules</text><text class="s" x="880" y="254" text-anchor="middle">no hallucination</text>
+  <text class="plus" x="995" y="248" text-anchor="middle">+</text>
+  <rect class="box" x="1030" y="190" width="180" height="90"/><text class="h" x="1120" y="228" text-anchor="middle">Format</text><text class="s" x="1120" y="254" text-anchor="middle">table / checklist</text>
+</svg>

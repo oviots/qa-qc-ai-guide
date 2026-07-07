@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="540" viewBox="0 0 1280 540" role="img" aria-labelledby="title desc">
+<title id="title">Prompt contract</title>
+<desc id="desc">Goal, context, rules, format.</desc>
+<style>
+.bg{fill:#f8fafc}.surface{fill:#fff;stroke:#dbe3ee;stroke-width:1}.card,.blue,.green,.amber,.rose,.slate,.violet,.note{stroke-width:1.5;rx:16;filter:url(#shadow)}.card{fill:#fff;stroke:#cbd5e1}.blue{fill:#eff6ff;stroke:#60a5fa}.green{fill:#ecfdf5;stroke:#34d399}.amber{fill:#fffbeb;stroke:#f59e0b}.rose{fill:#fff1f2;stroke:#fb7185}.slate{fill:#f1f5f9;stroke:#94a3b8}.violet{fill:#f5f3ff;stroke:#a78bfa}.note{fill:#fff;stroke:#dbe3ee}.title{font:700 30px Arial,sans-serif;fill:#0f172a}.subtitle{font:15px Arial,sans-serif;fill:#475569}.label{font:700 13px Arial,sans-serif;letter-spacing:.7px;fill:#64748b}.cardTitle{font:700 18px Arial,sans-serif;fill:#0f172a}.body{font:15px Arial,sans-serif;fill:#334155}.small{font:14px Arial,sans-serif;fill:#475569}.tiny{font:13px Arial,sans-serif;fill:#64748b}.num{fill:#0f172a}.numText{font:700 13px Arial,sans-serif;fill:#fff}.arrow{stroke:#64748b;stroke-width:2.4;fill:none;marker-end:url(#arrow);stroke-linecap:round;stroke-linejoin:round}.rail{fill:#e2e8f0;rx:10}
+</style>
+<defs>
+<filter id="shadow" x="-8%" y="-8%" width="116%" height="124%"><feDropShadow dx="0" dy="8" stdDeviation="7" flood-color="#0f172a" flood-opacity="0.10"/></filter>
+<marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 Z" fill="#64748b"/></marker>
+</defs>
+<rect class="bg" width="1280" height="540"/>
+<rect class="surface" x="26" y="26" width="1228" height="488" rx="24"/>
+<text x="60" y="76" class="title" text-anchor="start">Prompt contract</text>
+<text x="60" y="105" class="subtitle" text-anchor="start">Goal, context, rules, format.</text>
+
+<rect class="blue" x="84" y="150" width="240" height="84"/>
+<circle class="num" cx="112" cy="180" r="15"/>
+<text x="112" y="185" class="numText" text-anchor="middle">1</text>
+<text x="140" y="185" class="cardTitle" text-anchor="start">Goal</text>
+<text x="204" y="210" class="small" text-anchor="middle">làm gì?</text>
+<rect class="green" x="956" y="150" width="240" height="84"/>
+<circle class="num" cx="984" cy="180" r="15"/>
+<text x="984" y="185" class="numText" text-anchor="middle">2</text>
+<text x="1012" y="185" class="cardTitle" text-anchor="start">Context</text>
+<text x="1076" y="210" class="small" text-anchor="middle">dựa vào đâu?</text>
+<rect class="amber" x="84" y="340" width="240" height="84"/>
+<circle class="num" cx="112" cy="370" r="15"/>
+<text x="112" y="375" class="numText" text-anchor="middle">3</text>
+<text x="140" y="375" class="cardTitle" text-anchor="start">Rules</text>
+<text x="204" y="400" class="small" text-anchor="middle">giới hạn?</text>
+<rect class="rose" x="956" y="340" width="240" height="84"/>
+<circle class="num" cx="984" cy="370" r="15"/>
+<text x="984" y="375" class="numText" text-anchor="middle">4</text>
+<text x="1012" y="375" class="cardTitle" text-anchor="start">Format</text>
+<text x="1076" y="400" class="small" text-anchor="middle">output kiểu gì?</text>
+<rect class="card" x="500" y="224" width="280" height="96"/>
+<text x="640" y="260" class="cardTitle" text-anchor="middle">Prompt</text>
+<text x="640" y="292" class="small" text-anchor="middle">goal + context + rules + format</text>
+<path class="arrow" d="M324 192 C412 192 420 256 500 256"/>
+<path class="arrow" d="M956 192 C868 192 860 256 780 256"/>
+<path class="arrow" d="M324 382 C412 382 420 288 500 288"/>
+<path class="arrow" d="M956 382 C868 382 860 288 780 288"/>
+
+</svg>

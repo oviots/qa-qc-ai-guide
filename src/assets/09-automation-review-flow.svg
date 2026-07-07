@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="460" viewBox="0 0 1280 460" role="img" aria-labelledby="title desc">
+  <title id="title">Automation review flow</title>
+  <desc id="desc">A QA automation flow where AI creates draft code and humans review stability.</desc>
+  <style>
+    .bg{fill:#f8fafc}.panel{fill:#fff;stroke:#dbe3ee;stroke-width:1.5}.title{font:700 28px Arial,sans-serif;fill:#0f172a}.sub{font:15px Arial,sans-serif;fill:#475569}.box{fill:#ecfeff;stroke:#22d3ee;stroke-width:1.5;rx:14}.warn{fill:#fffbeb;stroke:#f59e0b}.done{fill:#ecfdf5;stroke:#34d399}.h{font:700 17px Arial,sans-serif;fill:#0f172a}.s{font:14px Arial,sans-serif;fill:#475569}.arrow{stroke:#64748b;stroke-width:2.4;fill:none;marker-end:url(#arrow);stroke-linecap:round}.loop{stroke:#f59e0b;stroke-width:2.2;fill:none;marker-end:url(#arrow2);stroke-linecap:round;stroke-dasharray:7 7}
+  </style>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 Z" fill="#64748b"/></marker>
+    <marker id="arrow2" markerWidth="12" markerHeight="12" refX="10" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 Z" fill="#f59e0b"/></marker>
+  </defs>
+  <rect class="bg" width="1280" height="460"/>
+  <rect class="panel" x="32" y="28" width="1216" height="404" rx="24"/>
+  <text class="title" x="64" y="76">AI for Automation QA</text>
+  <text class="sub" x="64" y="104">Không merge code AI tạo nếu chưa chạy, debug và review độ ổn định selector.</text>
+  <rect class="box" x="88" y="184" width="190" height="92"/>
+  <text class="h" x="183" y="220" text-anchor="middle">Scenario</text>
+  <text class="s" x="183" y="246" text-anchor="middle">case cần automate</text>
+  <rect class="box" x="342" y="184" width="190" height="92"/>
+  <text class="h" x="437" y="220" text-anchor="middle">AI draft</text>
+  <text class="s" x="437" y="246" text-anchor="middle">code + selector</text>
+  <rect class="box warn" x="596" y="184" width="190" height="92"/>
+  <text class="h" x="691" y="220" text-anchor="middle">Run locally</text>
+  <text class="s" x="691" y="246" text-anchor="middle">fail thì debug</text>
+  <rect class="box warn" x="850" y="184" width="190" height="92"/>
+  <text class="h" x="945" y="220" text-anchor="middle">Review</text>
+  <text class="s" x="945" y="246" text-anchor="middle">flaky + maintain</text>
+  <rect class="box done" x="1104" y="184" width="126" height="92"/>
+  <text class="h" x="1167" y="220" text-anchor="middle">Merge</text>
+  <text class="s" x="1167" y="246" text-anchor="middle">khi ổn</text>
+  <path class="arrow" d="M278 230 H342"/>
+  <path class="arrow" d="M532 230 H596"/>
+  <path class="arrow" d="M786 230 H850"/>
+  <path class="arrow" d="M1040 230 H1104"/>
+  <path class="loop" d="M945 184 V142 H437 V184"/>
+  <text class="s" x="691" y="133" text-anchor="middle">sai behavior thì sửa prompt hoặc tự sửa code</text>
+</svg>

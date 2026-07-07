@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="480" viewBox="0 0 1280 480" role="img" aria-labelledby="title desc">
+  <title id="title">Bug report and log analysis flow</title>
+  <desc id="desc">A QA/QC flow for using AI to improve bug reports and summarize logs.</desc>
+  <style>
+    .bg{fill:#f8fafc}.surface{fill:#fff;stroke:#dbe3ee}.box{stroke-width:1.5;rx:16;filter:url(#shadow)}.raw{fill:#eff6ff;stroke:#60a5fa}.ai{fill:#ecfdf5;stroke:#34d399}.qa{fill:#fffbeb;stroke:#f59e0b}.out{fill:#fff1f2;stroke:#fb7185}.title{font:700 30px Arial,sans-serif;fill:#0f172a}.sub{font:15px Arial,sans-serif;fill:#475569}.h{font:700 18px Arial,sans-serif;fill:#0f172a}.s{font:14px Arial,sans-serif;fill:#475569}.arrow{stroke:#64748b;stroke-width:2.4;fill:none;marker-end:url(#arrow);stroke-linecap:round}
+  </style>
+  <defs><filter id="shadow" x="-8%" y="-8%" width="116%" height="124%"><feDropShadow dx="0" dy="8" stdDeviation="7" flood-color="#0f172a" flood-opacity=".10"/></filter><marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 Z" fill="#64748b"/></marker></defs>
+  <rect class="bg" width="1280" height="480"/><rect class="surface" x="26" y="26" width="1228" height="428" rx="24"/>
+  <text x="60" y="76" class="title">Bug + Log workflow</text><text x="60" y="105" class="sub">AI giúp làm rõ evidence; QA/QC giữ quyền kết luận.</text>
+  <rect class="box raw" x="80" y="195" width="210" height="92"/><text class="h" x="185" y="232" text-anchor="middle">Bug draft</text><text class="s" x="185" y="260" text-anchor="middle">steps + evidence</text>
+  <rect class="box ai" x="360" y="195" width="210" height="92"/><text class="h" x="465" y="232" text-anchor="middle">AI rewrite</text><text class="s" x="465" y="260" text-anchor="middle">clear structure</text>
+  <rect class="box qa" x="640" y="195" width="210" height="92"/><text class="h" x="745" y="232" text-anchor="middle">QA verify</text><text class="s" x="745" y="260" text-anchor="middle">repro + severity</text>
+  <rect class="box out" x="920" y="195" width="260" height="92"/><text class="h" x="1050" y="232" text-anchor="middle">Final bug report</text><text class="s" x="1050" y="260" text-anchor="middle">no guessed root cause</text>
+  <path class="arrow" d="M290 241 H360"/><path class="arrow" d="M570 241 H640"/><path class="arrow" d="M850 241 H920"/>
+</svg>

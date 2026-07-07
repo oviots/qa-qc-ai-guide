@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="520" viewBox="0 0 1280 520" role="img" aria-labelledby="title desc">
+  <title id="title">QA/QC AI learning flow</title>
+  <desc id="desc">A compact learning flow for using AI safely in QA/QC work.</desc>
+  <style>
+    .bg{fill:#f8fafc}.surface{fill:#fff;stroke:#dbe3ee}.box{stroke-width:1.5;rx:16;filter:url(#shadow)}.safe{fill:#eff6ff;stroke:#60a5fa}.work{fill:#ecfdf5;stroke:#34d399}.review{fill:#fffbeb;stroke:#f59e0b}.team{fill:#f5f3ff;stroke:#a78bfa}.title{font:700 30px Arial,sans-serif;fill:#0f172a}.sub{font:15px Arial,sans-serif;fill:#475569}.h{font:700 18px Arial,sans-serif;fill:#0f172a}.s{font:14px Arial,sans-serif;fill:#475569}.n{fill:#0f172a}.nt{font:700 13px Arial,sans-serif;fill:#fff}.arrow{stroke:#64748b;stroke-width:2.4;fill:none;marker-end:url(#arrow);stroke-linecap:round}
+  </style>
+  <defs>
+    <filter id="shadow" x="-8%" y="-8%" width="116%" height="124%"><feDropShadow dx="0" dy="8" stdDeviation="7" flood-color="#0f172a" flood-opacity=".10"/></filter>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 Z" fill="#64748b"/></marker>
+  </defs>
+  <rect class="bg" width="1280" height="520"/>
+  <rect class="surface" x="26" y="26" width="1228" height="468" rx="24"/>
+  <text x="60" y="76" class="title">QA/QC AI Guide</text>
+  <text x="60" y="105" class="sub">Học cách dùng AI như một trợ lý tạo draft, không phải nguồn quyết định cuối cùng.</text>
+  <rect class="box safe" x="80" y="190" width="230" height="112"/>
+  <circle class="n" cx="112" cy="228" r="15"/><text class="nt" x="112" y="233" text-anchor="middle">1</text>
+  <text class="h" x="150" y="225">Safety</text><text class="s" x="195" y="258" text-anchor="middle">mask data + review</text>
+  <rect class="box safe" x="370" y="190" width="230" height="112"/>
+  <circle class="n" cx="402" cy="228" r="15"/><text class="nt" x="402" y="233" text-anchor="middle">2</text>
+  <text class="h" x="440" y="225">Context</text><text class="s" x="485" y="258" text-anchor="middle">đúng phần cần hỏi</text>
+  <rect class="box work" x="660" y="190" width="230" height="112"/>
+  <circle class="n" cx="692" cy="228" r="15"/><text class="nt" x="692" y="233" text-anchor="middle">3</text>
+  <text class="h" x="730" y="225">QA Workflow</text><text class="s" x="775" y="258" text-anchor="middle">requirement -> test</text>
+  <rect class="box review" x="950" y="190" width="230" height="112"/>
+  <circle class="n" cx="982" cy="228" r="15"/><text class="nt" x="982" y="233" text-anchor="middle">4</text>
+  <text class="h" x="1020" y="225">Review</text><text class="s" x="1065" y="258" text-anchor="middle">evidence + checklist</text>
+  <path class="arrow" d="M310 246 H370"/><path class="arrow" d="M600 246 H660"/><path class="arrow" d="M890 246 H950"/>
+  <rect class="box team" x="430" y="360" width="420" height="76"/>
+  <text class="h" x="640" y="392" text-anchor="middle">Team adoption</text>
+  <text class="s" x="640" y="418" text-anchor="middle">prompt library + QA lead review + rollout</text>
+  <path class="arrow" d="M1065 302 V332 H640 V360"/>
+</svg>

@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="620" viewBox="0 0 1280 620" role="img" aria-labelledby="title desc">
+<title id="title">OVTeleport Agent core flow</title>
+<desc id="desc">A session input is assembled into context, routed to a model provider, streamed through the LLM, settled through tools, persisted as events, rendered in the UI, and continued when tool results or queued input require another turn.</desc>
+<style>
+.bg{fill:#f8fafc}.surface{fill:#fff;stroke:#dbe3ee;stroke-width:1}.box,.input,.context,.model,.llm,.tool,.event,.loop{stroke-width:1.5;rx:16;filter:url(#shadow)}.input{fill:#eff6ff;stroke:#60a5fa}.context{fill:#f1f5f9;stroke:#94a3b8}.model{fill:#fffbeb;stroke:#f59e0b}.llm{fill:#ecfdf5;stroke:#34d399}.tool{fill:#fff1f2;stroke:#fb7185}.event{fill:#f5f3ff;stroke:#a78bfa}.loop{fill:#fff;stroke:#cbd5e1}.title{font:700 30px Arial,sans-serif;fill:#0f172a}.subtitle{font:15px Arial,sans-serif;fill:#475569}.label{font:700 13px Arial,sans-serif;letter-spacing:.7px;fill:#64748b}.boxTitle{font:700 18px Arial,sans-serif;fill:#0f172a}.small{font:14px Arial,sans-serif;fill:#475569}.tiny{font:13px Arial,sans-serif;fill:#64748b}.num{fill:#0f172a}.numText{font:700 13px Arial,sans-serif;fill:#fff}.arrow{stroke:#64748b;stroke-width:2.4;fill:none;marker-end:url(#arrow);stroke-linecap:round;stroke-linejoin:round}.soft{stroke:#94a3b8;stroke-width:2;fill:none;marker-end:url(#arrowSoft);stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:6 6}
+</style>
+<defs>
+<filter id="shadow" x="-8%" y="-8%" width="116%" height="124%"><feDropShadow dx="0" dy="8" stdDeviation="7" flood-color="#0f172a" flood-opacity="0.10"/></filter>
+<marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 Z" fill="#64748b"/></marker>
+<marker id="arrowSoft" markerWidth="12" markerHeight="12" refX="10" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 Z" fill="#94a3b8"/></marker>
+</defs>
+<rect class="bg" width="1280" height="620"/>
+<rect class="surface" x="26" y="26" width="1228" height="568" rx="24"/>
+<text x="60" y="76" class="title">OVTeleport Agent Flow</text>
+<text x="60" y="105" class="subtitle">Session runner -> context -> model -> stream -> tools -> events -> UI -> continuation.</text>
+
+<text x="86" y="152" class="label">REQUEST</text>
+<rect class="input" x="86" y="176" width="210" height="92"/>
+<circle class="num" cx="116" cy="210" r="15"/>
+<text x="116" y="215" class="numText" text-anchor="middle">1</text>
+<text x="150" y="207" class="boxTitle">Session input</text>
+<text x="191" y="236" class="small" text-anchor="middle">user / queue / steer</text>
+
+<text x="376" y="152" class="label">ASSEMBLE</text>
+<rect class="context" x="376" y="176" width="250" height="92"/>
+<circle class="num" cx="406" cy="210" r="15"/>
+<text x="406" y="215" class="numText" text-anchor="middle">2</text>
+<text x="440" y="207" class="boxTitle">System context</text>
+<text x="501" y="236" class="small" text-anchor="middle">env + skills + MCP + refs</text>
+
+<text x="706" y="152" class="label">ROUTE</text>
+<rect class="model" x="706" y="176" width="230" height="92"/>
+<circle class="num" cx="736" cy="210" r="15"/>
+<text x="736" y="215" class="numText" text-anchor="middle">3</text>
+<text x="770" y="207" class="boxTitle">Model resolver</text>
+<text x="821" y="236" class="small" text-anchor="middle">catalog + credential</text>
+
+<text x="1016" y="152" class="label">PROVIDER TURN</text>
+<rect class="llm" x="1016" y="176" width="210" height="92"/>
+<circle class="num" cx="1046" cy="210" r="15"/>
+<text x="1046" y="215" class="numText" text-anchor="middle">4</text>
+<text x="1080" y="207" class="boxTitle">LLM stream</text>
+<text x="1121" y="236" class="small" text-anchor="middle">text / reasoning / calls</text>
+
+<path class="arrow" d="M296 222 H376"/>
+<path class="arrow" d="M626 222 H706"/>
+<path class="arrow" d="M936 222 H1016"/>
+
+<text x="86" y="352" class="label">SIDE EFFECTS</text>
+<rect class="tool" x="86" y="376" width="250" height="92"/>
+<circle class="num" cx="116" cy="410" r="15"/>
+<text x="116" y="415" class="numText" text-anchor="middle">5</text>
+<text x="150" y="407" class="boxTitle">Tool settlement</text>
+<text x="211" y="436" class="small" text-anchor="middle">permission + registry + MCP</text>
+
+<text x="426" y="352" class="label">DURABLE LOG</text>
+<rect class="event" x="426" y="376" width="250" height="92"/>
+<circle class="num" cx="456" cy="410" r="15"/>
+<text x="456" y="415" class="numText" text-anchor="middle">6</text>
+<text x="490" y="407" class="boxTitle">Session events</text>
+<text x="551" y="436" class="small" text-anchor="middle">text + tool + usage</text>
+
+<text x="766" y="352" class="label">RENDER</text>
+<rect class="event" x="766" y="376" width="210" height="92"/>
+<circle class="num" cx="796" cy="410" r="15"/>
+<text x="796" y="415" class="numText" text-anchor="middle">7</text>
+<text x="830" y="407" class="boxTitle">UI timeline</text>
+<text x="871" y="436" class="small" text-anchor="middle">thinking / tools / diff</text>
+
+<text x="1066" y="352" class="label">LOOP</text>
+<rect class="loop" x="1066" y="376" width="160" height="92"/>
+<circle class="num" cx="1096" cy="410" r="15"/>
+<text x="1096" y="415" class="numText" text-anchor="middle">8</text>
+<text x="1130" y="407" class="boxTitle">Continue</text>
+<text x="1146" y="436" class="small" text-anchor="middle">tool result / steer</text>
+
+<path class="arrow" d="M1121 268 V322 H211 V376"/>
+<path class="arrow" d="M336 422 H426"/>
+<path class="arrow" d="M676 422 H766"/>
+<path class="arrow" d="M976 422 H1066"/>
+<path class="soft" d="M1146 376 V312 H501 V268"/>
+
+<rect class="loop" x="376" y="510" width="530" height="44"/>
+<text x="641" y="537" class="tiny" text-anchor="middle">Compaction and max-step guards keep the loop bounded.</text>
+</svg>

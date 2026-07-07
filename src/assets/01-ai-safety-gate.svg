@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="480" viewBox="0 0 1280 480" role="img" aria-labelledby="title desc">
+  <title id="title">AI safety gate for QA/QC</title>
+  <desc id="desc">A decision flow before sending QA/QC data to an AI tool.</desc>
+  <style>
+    .bg{fill:#f8fafc}.surface{fill:#fff;stroke:#dbe3ee}.box{stroke-width:1.5;rx:16;filter:url(#shadow)}.q{fill:#eff6ff;stroke:#60a5fa}.ok{fill:#ecfdf5;stroke:#34d399}.warn{fill:#fff1f2;stroke:#fb7185}.title{font:700 30px Arial,sans-serif;fill:#0f172a}.sub{font:15px Arial,sans-serif;fill:#475569}.h{font:700 18px Arial,sans-serif;fill:#0f172a}.s{font:14px Arial,sans-serif;fill:#475569}.arrow{stroke:#64748b;stroke-width:2.4;fill:none;marker-end:url(#arrow);stroke-linecap:round}
+  </style>
+  <defs><filter id="shadow" x="-8%" y="-8%" width="116%" height="124%"><feDropShadow dx="0" dy="8" stdDeviation="7" flood-color="#0f172a" flood-opacity=".10"/></filter><marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 Z" fill="#64748b"/></marker></defs>
+  <rect class="bg" width="1280" height="480"/><rect class="surface" x="26" y="26" width="1228" height="428" rx="24"/>
+  <text x="60" y="76" class="title">Safety gate</text><text x="60" y="105" class="sub">Trước khi paste dữ liệu vào AI, đi qua 3 câu hỏi.</text>
+  <rect class="box q" x="80" y="188" width="250" height="100"/><text class="h" x="205" y="228" text-anchor="middle">Có dữ liệu nhạy cảm?</text><text class="s" x="205" y="258" text-anchor="middle">PII, token, log thật</text>
+  <rect class="box q" x="400" y="188" width="250" height="100"/><text class="h" x="525" y="228" text-anchor="middle">Đã mask chưa?</text><text class="s" x="525" y="258" text-anchor="middle">ẩn user, key, ID</text>
+  <rect class="box q" x="720" y="188" width="250" height="100"/><text class="h" x="845" y="228" text-anchor="middle">Có policy cho phép?</text><text class="s" x="845" y="258" text-anchor="middle">team/company rule</text>
+  <rect class="box ok" x="1040" y="140" width="170" height="78"/><text class="h" x="1125" y="176" text-anchor="middle">Use AI</text><text class="s" x="1125" y="200" text-anchor="middle">draft only</text>
+  <rect class="box warn" x="1040" y="270" width="170" height="78"/><text class="h" x="1125" y="306" text-anchor="middle">Stop</text><text class="s" x="1125" y="330" text-anchor="middle">ask lead first</text>
+  <path class="arrow" d="M330 238 H400"/><path class="arrow" d="M650 238 H720"/><path class="arrow" d="M970 220 H1040"/><path class="arrow" d="M970 256 H1040"/>
+</svg>

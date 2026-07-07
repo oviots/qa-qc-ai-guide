@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="460" viewBox="0 0 1280 460" role="img" aria-labelledby="title desc">
+  <title id="title">Test case review flow</title>
+  <desc id="desc">A QA flow from requirement to final test suite with AI draft and QA review.</desc>
+  <style>
+    .bg{fill:#f8fafc}.panel{fill:#fff;stroke:#dbe3ee;stroke-width:1.5}.title{font:700 28px Arial,sans-serif;fill:#0f172a}.sub{font:15px Arial,sans-serif;fill:#475569}.box{fill:#f0fdfa;stroke:#14b8a6;stroke-width:1.5;rx:14}.review{fill:#fffbeb;stroke:#f59e0b}.final{fill:#f5f3ff;stroke:#a78bfa}.h{font:700 17px Arial,sans-serif;fill:#0f172a}.s{font:14px Arial,sans-serif;fill:#475569}.arrow{stroke:#64748b;stroke-width:2.4;fill:none;marker-end:url(#arrow);stroke-linecap:round}.loop{stroke:#f59e0b;stroke-width:2.2;fill:none;marker-end:url(#arrow2);stroke-linecap:round;stroke-dasharray:7 7}
+  </style>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 Z" fill="#64748b"/></marker>
+    <marker id="arrow2" markerWidth="12" markerHeight="12" refX="10" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 Z" fill="#f59e0b"/></marker>
+  </defs>
+  <rect class="bg" width="1280" height="460"/>
+  <rect class="panel" x="32" y="28" width="1216" height="404" rx="24"/>
+  <text class="title" x="64" y="76">AI-assisted Test Case Design</text>
+  <text class="sub" x="64" y="104">AI tạo draft nhanh, QA/QC quyết định coverage và expected result cuối cùng.</text>
+  <rect class="box" x="72" y="180" width="184" height="92"/>
+  <text class="h" x="164" y="216" text-anchor="middle">Requirement</text>
+  <text class="s" x="164" y="242" text-anchor="middle">rule đã rõ</text>
+  <rect class="box" x="310" y="180" width="184" height="92"/>
+  <text class="h" x="402" y="216" text-anchor="middle">Scenario</text>
+  <text class="s" x="402" y="242" text-anchor="middle">coverage trước</text>
+  <rect class="box" x="548" y="180" width="184" height="92"/>
+  <text class="h" x="640" y="216" text-anchor="middle">AI draft</text>
+  <text class="s" x="640" y="242" text-anchor="middle">case chi tiết</text>
+  <rect class="box review" x="786" y="180" width="184" height="92"/>
+  <text class="h" x="878" y="216" text-anchor="middle">QA review</text>
+  <text class="s" x="878" y="242" text-anchor="middle">risk + priority</text>
+  <rect class="box final" x="1024" y="180" width="184" height="92"/>
+  <text class="h" x="1116" y="216" text-anchor="middle">Test suite</text>
+  <text class="s" x="1116" y="242" text-anchor="middle">ready to run</text>
+  <path class="arrow" d="M256 226 H310"/>
+  <path class="arrow" d="M494 226 H548"/>
+  <path class="arrow" d="M732 226 H786"/>
+  <path class="arrow" d="M970 226 H1024"/>
+  <path class="loop" d="M878 180 V142 H640 V180"/>
+  <text class="s" x="759" y="133" text-anchor="middle">thiếu rule thì quay lại prompt</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="460" viewBox="0 0 1280 460" role="img" aria-labelledby="title desc">
+  <title id="title">Token and context budget</title>
+  <desc id="desc">A compact view of what QA should keep or remove before sending context to AI.</desc>
+  <style>
+    .bg{fill:#f8fafc}.panel{fill:#fff;stroke:#dbe3ee;stroke-width:1.5}.title{font:700 28px Arial,sans-serif;fill:#0f172a}.sub{font:15px Arial,sans-serif;fill:#475569}.box{stroke-width:1.5;rx:14}.keep{fill:#ecfdf5;stroke:#34d399}.drop{fill:#fff7ed;stroke:#fb923c}.ai{fill:#eff6ff;stroke:#60a5fa}.h{font:700 17px Arial,sans-serif;fill:#0f172a}.s{font:14px Arial,sans-serif;fill:#475569}.arrow{stroke:#64748b;stroke-width:2.4;fill:none;marker-end:url(#arrow);stroke-linecap:round}.line{stroke:#cbd5e1;stroke-width:1.5}
+  </style>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 Z" fill="#64748b"/></marker>
+  </defs>
+  <rect class="bg" width="1280" height="460"/>
+  <rect class="panel" x="32" y="28" width="1216" height="404" rx="24"/>
+  <text class="title" x="64" y="76">Token &amp; Context Window</text>
+  <text class="sub" x="64" y="104">Context tốt là đủ thông tin để trả lời đúng, không phải paste càng nhiều càng tốt.</text>
+  <rect class="box keep" x="88" y="164" width="210" height="88"/>
+  <text class="h" x="193" y="198" text-anchor="middle">Feature / rule</text>
+  <text class="s" x="193" y="224" text-anchor="middle">phần liên quan</text>
+  <rect class="box keep" x="352" y="164" width="210" height="88"/>
+  <text class="h" x="457" y="198" text-anchor="middle">Focused evidence</text>
+  <text class="s" x="457" y="224" text-anchor="middle">log, API, screenshot</text>
+  <rect class="box keep" x="616" y="164" width="210" height="88"/>
+  <text class="h" x="721" y="198" text-anchor="middle">Clear task</text>
+  <text class="s" x="721" y="224" text-anchor="middle">cần AI làm gì</text>
+  <rect class="box ai" x="910" y="150" width="250" height="116"/>
+  <text class="h" x="1035" y="194" text-anchor="middle">AI response</text>
+  <text class="s" x="1035" y="222" text-anchor="middle">ít nhiễu, dễ review</text>
+  <path class="arrow" d="M298 208 H352"/>
+  <path class="arrow" d="M562 208 H616"/>
+  <path class="arrow" d="M826 208 H910"/>
+  <line class="line" x1="88" y1="318" x2="1160" y2="318"/>
+  <rect class="box drop" x="126" y="348" width="220" height="54"/>
+  <text class="h" x="236" y="382" text-anchor="middle">Bỏ noise</text>
+  <rect class="box drop" x="405" y="348" width="220" height="54"/>
+  <text class="h" x="515" y="382" text-anchor="middle">Mask data thật</text>
+  <rect class="box drop" x="684" y="348" width="220" height="54"/>
+  <text class="h" x="794" y="382" text-anchor="middle">Cắt log cũ</text>
+  <rect class="box drop" x="963" y="348" width="220" height="54"/>
+  <text class="h" x="1073" y="382" text-anchor="middle">Nêu constraint</text>
+</svg>

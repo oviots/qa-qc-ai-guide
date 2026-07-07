@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="460" viewBox="0 0 1280 460" role="img" aria-labelledby="title desc">
+  <title id="title">Test data matrix</title>
+  <desc id="desc">A visual matrix for common QA test data groups.</desc>
+  <style>
+    .bg{fill:#f8fafc}.panel{fill:#fff;stroke:#dbe3ee;stroke-width:1.5}.title{font:700 28px Arial,sans-serif;fill:#0f172a}.sub{font:15px Arial,sans-serif;fill:#475569}.cell{stroke-width:1.5;rx:14}.a{fill:#ecfdf5;stroke:#34d399}.b{fill:#eff6ff;stroke:#60a5fa}.c{fill:#fff7ed;stroke:#fb923c}.d{fill:#f5f3ff;stroke:#a78bfa}.h{font:700 18px Arial,sans-serif;fill:#0f172a}.s{font:14px Arial,sans-serif;fill:#475569}
+  </style>
+  <rect class="bg" width="1280" height="460"/>
+  <rect class="panel" x="32" y="28" width="1216" height="404" rx="24"/>
+  <text class="title" x="64" y="76">Test Data Matrix</text>
+  <text class="sub" x="64" y="104">Dùng AI để brainstorm đủ nhóm dữ liệu, sau đó kiểm lại với schema và validation thật.</text>
+  <rect class="cell a" x="96" y="154" width="500" height="108"/>
+  <text class="h" x="346" y="196" text-anchor="middle">Valid data</text>
+  <text class="s" x="346" y="224" text-anchor="middle">flow chính, dữ liệu hợp lệ</text>
+  <rect class="cell b" x="684" y="154" width="500" height="108"/>
+  <text class="h" x="934" y="196" text-anchor="middle">Invalid data</text>
+  <text class="s" x="934" y="224" text-anchor="middle">validation, error message</text>
+  <rect class="cell c" x="96" y="306" width="500" height="82"/>
+  <text class="h" x="346" y="340" text-anchor="middle">Boundary data</text>
+  <text class="s" x="346" y="366" text-anchor="middle">min, max, empty, large</text>
+  <rect class="cell d" x="684" y="306" width="500" height="82"/>
+  <text class="h" x="934" y="340" text-anchor="middle">State / permission</text>
+  <text class="s" x="934" y="366" text-anchor="middle">role, status, transition</text>
+</svg>

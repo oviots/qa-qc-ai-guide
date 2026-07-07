@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="560" viewBox="0 0 1280 560" role="img" aria-labelledby="title desc">
+<title id="title">Tool Calling lifecycle</title>
+<desc id="desc">Model creates a tool request, runtime validates and executes it, then returns a result to the model.</desc>
+<style>
+.bg{fill:#f8fafc}.surface{fill:#fff;stroke:#dbe3ee;stroke-width:1}.card,.blue,.green,.amber,.rose,.slate,.note{stroke-width:1.5;rx:16;filter:url(#shadow)}.blue{fill:#eff6ff;stroke:#60a5fa}.green{fill:#ecfdf5;stroke:#34d399}.amber{fill:#fffbeb;stroke:#f59e0b}.rose{fill:#fff1f2;stroke:#fb7185}.slate{fill:#f1f5f9;stroke:#94a3b8}.note{fill:#fff;stroke:#dbe3ee}.title{font:700 30px Arial,sans-serif;fill:#0f172a}.subtitle{font:15px Arial,sans-serif;fill:#475569}.label{font:700 13px Arial,sans-serif;letter-spacing:.7px;fill:#64748b}.cardTitle{font:700 18px Arial,sans-serif;fill:#0f172a}.small{font:14px Arial,sans-serif;fill:#475569}.tiny{font:13px Arial,sans-serif;fill:#64748b}.num{fill:#0f172a}.numText{font:700 13px Arial,sans-serif;fill:#fff}.arrow{stroke:#64748b;stroke-width:2.4;fill:none;marker-end:url(#arrow);stroke-linecap:round;stroke-linejoin:round}.lane{fill:#f8fafc;stroke:#e2e8f0;stroke-width:1;rx:18}
+</style>
+<defs>
+<filter id="shadow" x="-8%" y="-8%" width="116%" height="124%"><feDropShadow dx="0" dy="8" stdDeviation="7" flood-color="#0f172a" flood-opacity="0.10"/></filter>
+<marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 Z" fill="#64748b"/></marker>
+</defs>
+<rect class="bg" width="1280" height="560"/>
+<rect class="surface" x="26" y="26" width="1228" height="508" rx="24"/>
+<text x="60" y="76" class="title" text-anchor="start">Tool Calling lifecycle</text>
+<text x="60" y="105" class="subtitle" text-anchor="start">Model request, runtime execute.</text>
+
+<rect class="lane" x="58" y="138" width="1164" height="130"/>
+<text x="82" y="164" class="label" text-anchor="start">MODEL LANE</text>
+<rect class="lane" x="58" y="314" width="1164" height="130"/>
+<text x="82" y="340" class="label" text-anchor="start">RUNTIME LANE</text>
+
+<rect class="blue" x="100" y="182" width="190" height="72"/>
+<circle class="num" cx="128" cy="212" r="15"/>
+<text x="128" y="217" class="numText" text-anchor="middle">1</text>
+<text x="156" y="217" class="cardTitle" text-anchor="start">Model</text>
+<text x="195" y="240" class="small" text-anchor="middle">needs data</text>
+
+<rect class="slate" x="390" y="182" width="210" height="72"/>
+<circle class="num" cx="418" cy="212" r="15"/>
+<text x="418" y="217" class="numText" text-anchor="middle">2</text>
+<text x="446" y="217" class="cardTitle" text-anchor="start">Tool request</text>
+<text x="495" y="240" class="small" text-anchor="middle">name + args</text>
+
+<rect class="rose" x="890" y="182" width="210" height="72"/>
+<circle class="num" cx="918" cy="212" r="15"/>
+<text x="918" y="217" class="numText" text-anchor="middle">5</text>
+<text x="946" y="217" class="cardTitle" text-anchor="start">Tool result</text>
+<text x="995" y="240" class="small" text-anchor="middle">observation</text>
+
+<rect class="amber" x="390" y="360" width="210" height="72"/>
+<circle class="num" cx="418" cy="390" r="15"/>
+<text x="418" y="395" class="numText" text-anchor="middle">3</text>
+<text x="446" y="395" class="cardTitle" text-anchor="start">Validate</text>
+<text x="495" y="418" class="small" text-anchor="middle">schema + permission</text>
+
+<rect class="green" x="690" y="360" width="210" height="72"/>
+<circle class="num" cx="718" cy="390" r="15"/>
+<text x="718" y="395" class="numText" text-anchor="middle">4</text>
+<text x="746" y="395" class="cardTitle" text-anchor="start">Execute</text>
+<text x="795" y="418" class="small" text-anchor="middle">runtime / API</text>
+
+<path class="arrow" d="M290 218 H390"/>
+<path class="arrow" d="M495 254 V360"/>
+<path class="arrow" d="M600 396 H690"/>
+<path class="arrow" d="M900 396 C965 396 995 336 995 254"/>
+
+<rect class="note" x="330" y="470" width="620" height="42"/>
+<text x="640" y="496" class="tiny" text-anchor="middle">Side-effect tools: require confirmation and audit log.</text>
+</svg>

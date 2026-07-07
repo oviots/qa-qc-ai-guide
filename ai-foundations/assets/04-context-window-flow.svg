@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="540" viewBox="0 0 1280 540" role="img" aria-labelledby="title desc">
+<title id="title">Context window</title>
+<desc id="desc">Available data is filtered, compressed, ranked, and packaged before the model sees it.</desc>
+<style>
+.bg{fill:#f8fafc}.surface{fill:#fff;stroke:#dbe3ee;stroke-width:1}.card,.blue,.green,.amber,.note{stroke-width:1.5;rx:16;filter:url(#shadow)}.card{fill:#fff;stroke:#cbd5e1}.blue{fill:#eff6ff;stroke:#60a5fa}.green{fill:#ecfdf5;stroke:#34d399}.amber{fill:#fffbeb;stroke:#f59e0b}.note{fill:#fff;stroke:#dbe3ee}.lane{fill:#f8fafc;stroke:#e2e8f0;stroke-width:1;rx:18}.title{font:700 30px Arial,sans-serif;fill:#0f172a}.subtitle{font:15px Arial,sans-serif;fill:#475569}.label{font:700 13px Arial,sans-serif;letter-spacing:.7px;fill:#64748b}.cardTitle{font:700 18px Arial,sans-serif;fill:#0f172a}.small{font:14px Arial,sans-serif;fill:#475569}.tiny{font:13px Arial,sans-serif;fill:#64748b}.num{fill:#0f172a}.numText{font:700 13px Arial,sans-serif;fill:#fff}.arrow{stroke:#64748b;stroke-width:2.4;fill:none;marker-end:url(#arrow);stroke-linecap:round;stroke-linejoin:round}
+</style>
+<defs>
+<filter id="shadow" x="-8%" y="-8%" width="116%" height="124%"><feDropShadow dx="0" dy="8" stdDeviation="7" flood-color="#0f172a" flood-opacity="0.10"/></filter>
+<marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 Z" fill="#64748b"/></marker>
+</defs>
+<rect class="bg" width="1280" height="540"/>
+<rect class="surface" x="26" y="26" width="1228" height="488" rx="24"/>
+<text x="60" y="76" class="title" text-anchor="start">Context window</text>
+<text x="60" y="105" class="subtitle" text-anchor="start">Chọn đúng dữ liệu cho request.</text>
+
+<rect class="card" x="72" y="220" width="250" height="100"/>
+<text x="197" y="256" class="cardTitle" text-anchor="middle">Sources</text>
+<text x="197" y="288" class="small" text-anchor="middle">docs / chat / logs / tools</text>
+
+<rect class="lane" x="392" y="154" width="330" height="232"/>
+<text x="418" y="184" class="label" text-anchor="start">SELECT CONTEXT</text>
+
+<rect class="blue" x="432" y="208" width="230" height="52"/>
+<circle class="num" cx="460" cy="234" r="14"/>
+<text x="460" y="239" class="numText" text-anchor="middle">1</text>
+<text x="488" y="239" class="cardTitle" text-anchor="start">Filter noise</text>
+
+<rect class="blue" x="432" y="268" width="230" height="52"/>
+<circle class="num" cx="460" cy="294" r="14"/>
+<text x="460" y="299" class="numText" text-anchor="middle">2</text>
+<text x="488" y="299" class="cardTitle" text-anchor="start">Compress</text>
+
+<rect class="blue" x="432" y="328" width="230" height="52"/>
+<circle class="num" cx="460" cy="354" r="14"/>
+<text x="460" y="359" class="numText" text-anchor="middle">3</text>
+<text x="488" y="359" class="cardTitle" text-anchor="start">Rank evidence</text>
+
+<rect class="green" x="800" y="220" width="250" height="100"/>
+<text x="925" y="256" class="cardTitle" text-anchor="middle">Context pack</text>
+<text x="925" y="288" class="small" text-anchor="middle">question + evidence + budget</text>
+
+<rect class="amber" x="1130" y="228" width="120" height="84"/>
+<circle class="num" cx="1158" cy="258" r="15"/>
+<text x="1158" y="263" class="numText" text-anchor="middle">4</text>
+<text x="1186" y="263" class="cardTitle" text-anchor="start">Model</text>
+<text x="1190" y="288" class="small" text-anchor="middle">sees pack</text>
+
+<path class="arrow" d="M322 270 H392"/>
+<path class="arrow" d="M722 270 H800"/>
+<path class="arrow" d="M1050 270 H1130"/>
+
+<rect class="note" x="392" y="430" width="500" height="42"/>
+<text x="642" y="456" class="tiny" text-anchor="middle">Context tốt là đủ dùng, không phải nhiều nhất.</text>
+</svg>

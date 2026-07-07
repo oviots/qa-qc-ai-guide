@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-labelledby="title desc">
+  <title id="title">FAQ decision map</title>
+  <desc id="desc">A quick decision map for common AI usage questions in QA/QC.</desc>
+  <style>
+    .bg{fill:#f8fafc}.panel{fill:#fff;stroke:#dbe3ee;stroke-width:1.5}.title{font:700 28px Arial,sans-serif;fill:#0f172a}.sub{font:15px Arial,sans-serif;fill:#475569}.box{stroke-width:1.5;rx:14}.q{fill:#eff6ff;stroke:#60a5fa}.yes{fill:#ecfdf5;stroke:#34d399}.warn{fill:#fff7ed;stroke:#fb923c}.no{fill:#fff1f2;stroke:#fb7185}.h{font:700 17px Arial,sans-serif;fill:#0f172a}.s{font:14px Arial,sans-serif;fill:#475569}.arrow{stroke:#64748b;stroke-width:2.4;fill:none;marker-end:url(#arrow);stroke-linecap:round}
+  </style>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 Z" fill="#64748b"/></marker>
+  </defs>
+  <rect class="bg" width="1280" height="420"/>
+  <rect class="panel" x="32" y="28" width="1216" height="364" rx="24"/>
+  <text class="title" x="64" y="76">FAQ Decision Map</text>
+  <text class="sub" x="64" y="104">Khi chưa chắc có nên dùng AI, kiểm tra theo ba câu hỏi này trước.</text>
+  <rect class="box q" x="90" y="168" width="250" height="96"/>
+  <text class="h" x="215" y="204" text-anchor="middle">Có dữ liệu nhạy cảm?</text>
+  <text class="s" x="215" y="232" text-anchor="middle">token, PII, log thật</text>
+  <rect class="box q" x="410" y="168" width="250" height="96"/>
+  <text class="h" x="535" y="204" text-anchor="middle">Có đủ context?</text>
+  <text class="s" x="535" y="232" text-anchor="middle">rule + evidence</text>
+  <rect class="box q" x="730" y="168" width="250" height="96"/>
+  <text class="h" x="855" y="204" text-anchor="middle">Có người review?</text>
+  <text class="s" x="855" y="232" text-anchor="middle">QA/QC chịu trách nhiệm</text>
+  <rect class="box yes" x="1050" y="132" width="150" height="64"/>
+  <text class="h" x="1125" y="170" text-anchor="middle">Dùng AI</text>
+  <rect class="box no" x="1050" y="236" width="150" height="64"/>
+  <text class="h" x="1125" y="274" text-anchor="middle">Dừng lại</text>
+  <path class="arrow" d="M340 216 H410"/>
+  <path class="arrow" d="M660 216 H730"/>
+  <path class="arrow" d="M980 196 H1050"/>
+  <path class="arrow" d="M980 236 H1050"/>
+</svg>

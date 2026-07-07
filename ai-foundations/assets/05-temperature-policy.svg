@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="520" viewBox="0 0 1280 520" role="img" aria-labelledby="title desc">
+<title id="title">Temperature policy</title>
+<desc id="desc">Chỉnh độ ngẫu nhiên của output.</desc>
+<style>
+.bg{fill:#f8fafc}.surface{fill:#fff;stroke:#dbe3ee;stroke-width:1}.card,.blue,.green,.amber,.rose,.slate,.violet,.note{stroke-width:1.5;rx:16;filter:url(#shadow)}.card{fill:#fff;stroke:#cbd5e1}.blue{fill:#eff6ff;stroke:#60a5fa}.green{fill:#ecfdf5;stroke:#34d399}.amber{fill:#fffbeb;stroke:#f59e0b}.rose{fill:#fff1f2;stroke:#fb7185}.slate{fill:#f1f5f9;stroke:#94a3b8}.violet{fill:#f5f3ff;stroke:#a78bfa}.note{fill:#fff;stroke:#dbe3ee}.title{font:700 30px Arial,sans-serif;fill:#0f172a}.subtitle{font:15px Arial,sans-serif;fill:#475569}.label{font:700 13px Arial,sans-serif;letter-spacing:.7px;fill:#64748b}.cardTitle{font:700 18px Arial,sans-serif;fill:#0f172a}.body{font:15px Arial,sans-serif;fill:#334155}.small{font:14px Arial,sans-serif;fill:#475569}.tiny{font:13px Arial,sans-serif;fill:#64748b}.num{fill:#0f172a}.numText{font:700 13px Arial,sans-serif;fill:#fff}.arrow{stroke:#64748b;stroke-width:2.4;fill:none;marker-end:url(#arrow);stroke-linecap:round;stroke-linejoin:round}.rail{fill:#e2e8f0;rx:10}
+</style>
+<defs>
+<filter id="shadow" x="-8%" y="-8%" width="116%" height="124%"><feDropShadow dx="0" dy="8" stdDeviation="7" flood-color="#0f172a" flood-opacity="0.10"/></filter>
+<marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 Z" fill="#64748b"/></marker>
+</defs>
+<rect class="bg" width="1280" height="520"/>
+<rect class="surface" x="26" y="26" width="1228" height="468" rx="24"/>
+<text x="60" y="76" class="title" text-anchor="start">Temperature policy</text>
+<text x="60" y="105" class="subtitle" text-anchor="start">Chỉnh độ ngẫu nhiên của output.</text>
+
+<rect class="rail" x="120" y="218" width="1040" height="34"/>
+<rect x="120" y="218" width="330" height="34" rx="17" fill="#bbf7d0"/>
+<rect x="450" y="218" width="380" height="34" fill="#bfdbfe"/>
+<rect x="830" y="218" width="330" height="34" rx="17" fill="#fde68a"/>
+<text x="120" y="198" class="label" text-anchor="start">ổn định</text><text x="1160" y="198" class="label" text-anchor="end">đa dạng</text>
+<circle cx="285" cy="235" r="13" fill="#15803d"/>
+<circle cx="640" cy="235" r="13" fill="#0369a1"/>
+<circle cx="995" cy="235" r="13" fill="#b45309"/>
+<rect class="green" x="120" y="326" width="290" height="92"/>
+<circle class="num" cx="148" cy="356" r="15"/>
+<text x="148" y="361" class="numText" text-anchor="middle">1</text>
+<text x="176" y="361" class="cardTitle" text-anchor="start">Low</text>
+<text x="265" y="394" class="small" text-anchor="middle">JSON / RAG / review</text>
+<rect class="blue" x="495" y="326" width="290" height="92"/>
+<circle class="num" cx="523" cy="356" r="15"/>
+<text x="523" y="361" class="numText" text-anchor="middle">2</text>
+<text x="551" y="361" class="cardTitle" text-anchor="start">Medium</text>
+<text x="640" y="394" class="small" text-anchor="middle">lesson / mentor</text>
+<rect class="amber" x="870" y="326" width="290" height="92"/>
+<circle class="num" cx="898" cy="356" r="15"/>
+<text x="898" y="361" class="numText" text-anchor="middle">3</text>
+<text x="926" y="361" class="cardTitle" text-anchor="start">Higher</text>
+<text x="1015" y="394" class="small" text-anchor="middle">brainstorm / variants</text>
+<rect class="note" x="375" y="122" width="530" height="44"/>
+<text x="640" y="150" class="tiny" text-anchor="middle">Đặt theo workflow.</text>
+
+</svg>

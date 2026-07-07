@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-labelledby="title desc">
+  <title id="title">Prompt template map</title>
+  <desc id="desc">A map showing when to use each QA prompt template.</desc>
+  <style>
+    .bg{fill:#f8fafc}.panel{fill:#fff;stroke:#dbe3ee;stroke-width:1.5}.title{font:700 28px Arial,sans-serif;fill:#0f172a}.sub{font:15px Arial,sans-serif;fill:#475569}.box{stroke-width:1.5;rx:14}.a{fill:#eff6ff;stroke:#60a5fa}.b{fill:#ecfdf5;stroke:#34d399}.c{fill:#fff7ed;stroke:#fb923c}.d{fill:#f5f3ff;stroke:#a78bfa}.h{font:700 17px Arial,sans-serif;fill:#0f172a}.s{font:14px Arial,sans-serif;fill:#475569}.arrow{stroke:#64748b;stroke-width:2.4;fill:none;marker-end:url(#arrow);stroke-linecap:round}
+  </style>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 Z" fill="#64748b"/></marker>
+  </defs>
+  <rect class="bg" width="1280" height="420"/>
+  <rect class="panel" x="32" y="28" width="1216" height="364" rx="24"/>
+  <text class="title" x="64" y="76">Prompt Template Map</text>
+  <text class="sub" x="64" y="104">Chọn template theo artifact QA/QC cần tạo hoặc review.</text>
+  <rect class="box a" x="84" y="174" width="220" height="86"/>
+  <text class="h" x="194" y="208" text-anchor="middle">Requirement</text>
+  <text class="s" x="194" y="234" text-anchor="middle">review + questions</text>
+  <rect class="box b" x="374" y="174" width="220" height="86"/>
+  <text class="h" x="484" y="208" text-anchor="middle">Test design</text>
+  <text class="s" x="484" y="234" text-anchor="middle">scenario + case</text>
+  <rect class="box c" x="664" y="174" width="220" height="86"/>
+  <text class="h" x="774" y="208" text-anchor="middle">Evidence</text>
+  <text class="s" x="774" y="234" text-anchor="middle">bug + log</text>
+  <rect class="box d" x="954" y="174" width="220" height="86"/>
+  <text class="h" x="1064" y="208" text-anchor="middle">Delivery</text>
+  <text class="s" x="1064" y="234" text-anchor="middle">automation + release</text>
+  <path class="arrow" d="M304 217 H374"/>
+  <path class="arrow" d="M594 217 H664"/>
+  <path class="arrow" d="M884 217 H954"/>
+</svg>

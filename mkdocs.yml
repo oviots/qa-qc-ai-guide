@@ -1,0 +1,57 @@
+site_name: QA/QC AI Guide
+site_description: Hướng dẫn QA/QC sử dụng AI assistant như ChatGPT trong công việc hằng ngày.
+repo_name: qa-qc-ai-guide
+docs_dir: src
+site_dir: site
+
+theme:
+  favicon: assets/favicon.ico
+  logo: assets/logo.png
+  name: material
+  language: vi
+  features:
+    - navigation.instant
+    - navigation.sections
+    - navigation.top
+    - search.highlight
+    - search.suggest
+    - toc.follow
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: teal
+
+nav:
+  - Tổng quan: README.md
+  - Bài học:
+      - 1. Nguyên tắc sử dụng AI an toàn: 01-ai-safety.md
+      - 2. Token và Context Window: 02-token-context-window.md
+      - 3. Cách viết prompt cho QA/QC: 03-prompting-for-qa.md
+      - 4. Phân tích requirement bằng AI: 04-requirement-analysis.md
+      - 5. Thiết kế test case bằng AI: 05-test-case-design.md
+      - 6. Tạo test data và edge case: 06-test-data-edge-cases.md
+      - 7. Viết bug report và phân tích log: 07-bug-report-log-analysis.md
+      - 8. Regression, exploratory và release checklist: 08-regression-exploratory-release.md
+      - 9. AI cho automation QA: 09-automation-qa.md
+      - 10. Quy trình áp dụng trong team: 10-team-process.md
+  - Phụ lục:
+      - Prompt templates: prompt-templates.md
+      - AI output review checklist: ai-output-review-checklist.md
+      - FAQ: faq.md
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - meta
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+
+plugins:
+  - search
+
+extra_css:
+  - assets/stylesheets/extra.css
