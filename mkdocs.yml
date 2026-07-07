@@ -1,5 +1,6 @@
 site_name: QA/QC AI Guide
 site_description: Hướng dẫn QA/QC sử dụng AI assistant như ChatGPT trong công việc hằng ngày.
+site_url: https://oviots.github.io/qa-qc-ai-guide/
 repo_name: qa-qc-ai-guide
 docs_dir: src
 site_dir: site
